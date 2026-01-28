@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ScreenSmart | Screen Time Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+  <div class="nav-container">
+    <div class="brand">
+      <img src="images/logo.png" alt="ScreenSmart Logo" class="logo-img">
+      <h1 class="logo">ScreenSmart</h1>
+    </div>
+  </div>
+  </nav>
+
+  <div class="container">
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Understanding Screen Time in Daily Life</h2>
+        <p>
+        Digital devices such as smartphones, computers, televisions, and gaming systems
+        have become an essential part of modern life. They support communication,
+        learning, and entertainment across all age groups.
+        </p>
+        <p>
+        However, prolonged and unregulated screen usage may contribute to eye strain,
+        disrupted sleep patterns, reduced concentration, and decreased physical activity.
+        These effects can vary depending on age and the type of device used.
+        </p>
+        <p>
+        By understanding appropriate screen time limits, individuals can make more
+        informed decisions and develop healthier, more balanced digital habits.
+        </p>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/screentime.jpg" alt="Screen time awareness">
+      </div>
+    </section>
+    <br>
+    <!-- PROGRAM EXPLANATION (CENTERED) -->
+    <section class="info center">
+      <h2>What Is the Screen Time Check?</h2>
+      <p>
+        The Screen Time Check is an awareness-based tool designed to help users
+        understand how much daily screen time is considered healthy.
+        By selecting an age group and the main device used, this program provides
+        clear recommendations and simple explanations to encourage healthier
+        digital habits.
+      </p>
+    </section>
+
+    <!-- CHECK FORM -->
+    <section class="card">
+      <h2>Check Your Screen Time</h2>
+
+      <div class="form-group">
+        <label for="age">Select Age Group</label>
+        <select id="age">
+          <option value="">Choose Age</option>
+          <option value="kids">3–5 years</option>
+          <option value="children">6–12 years</option>
+          <option value="teen">13–17 years</option>
+          <option value="youngAdult">18–24 years</option>
+          <option value="adult">25+ years</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="device">Main Device Used</label>
+        <select id="device">
+          <option value="">Choose Device</option>
+          <option value="smartphone">Smartphone</option>
+          <option value="tablet">Tablet</option>
+          <option value="laptop">Laptop</option>
+          <option value="desktop">Desktop</option>
+          <option value="tv">TV / Gaming Console</option>
+        </select>
+      </div>
+
+      <button onclick="calculateScreenTime()">Check Recommendation</button>
+    </section>
+
+    <!-- RESULT -->
+    <section id="result" class="card hidden">
+      <h2>Your Result</h2>
+      <p class="time" id="timeResult"></p>
+      <p class="explanation" id="explanation"></p>
+
+      <div class="impact">
+        <div class="impact-card">👁 Eye Health</div>
+        <div class="impact-card">🧠 Focus</div>
+        <div class="impact-card">😴 Sleep Quality</div>
+        <div class="impact-card">🏃 Physical Activity</div>
+      </div>
+    </section>
+
+    <footer>
+      <p>ScreenSmart © 2026 — Build healthy digital habits</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
